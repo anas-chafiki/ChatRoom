@@ -193,7 +193,7 @@ java Client.ChatClient
 
 ## 👨‍💻 Authors
 
-Developed as a Java Client-Server Networking Project.
+CHAFIKI ANAS & SEMLALI BRAHIM
 
 ## 📜 License
 
