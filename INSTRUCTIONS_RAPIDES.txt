@@ -1,0 +1,77 @@
+═══════════════════════════════════════════════════════════════
+   URGENT : AJOUTER LE DRIVER MYSQL AU PROJET INTELLIJ IDEA
+═══════════════════════════════════════════════════════════════
+
+L'erreur "ClassNotFoundException: com.mysql.cj.jdbc.Driver" signifie que
+le driver MySQL n'est pas ajouté au classpath du projet.
+
+═══════════════════════════════════════════════════════════════
+   SOLUTION RAPIDE (2 MINUTES)
+═══════════════════════════════════════════════════════════════
+
+ÉTAPE 1 : Vérifier que le driver est téléchargé
+───────────────────────────────────────────────────────────────
+   Vérifiez dans Windows Explorer :
+   C:\Users\pc\IdeaProjects\chat_room\lib\mysql-connector-j-8.0.33.jar
+   
+   Si le fichier n'existe pas :
+   → Téléchargez depuis : https://repo1.maven.org/maven2/com/mysql/mysql-connector-j/8.0.33/mysql-connector-j-8.0.33.jar
+   → Copiez le fichier JAR dans le dossier lib/
+
+
+ÉTAPE 2 : Ajouter le JAR dans IntelliJ IDEA (MÉTHODE SIMPLE)
+───────────────────────────────────────────────────────────────
+   
+   1. Dans IntelliJ IDEA, ouvrez l'explorateur de projet (à gauche)
+   
+   2. Naviguez vers : chat_room → lib → mysql-connector-j-8.0.33.jar
+   
+   3. Clic DROIT sur le fichier mysql-connector-j-8.0.33.jar
+   
+   4. Cliquez sur "Add as Library..."
+   
+   5. Dans la fenêtre :
+      - Level: Project Library
+      - Add to module: chat_room (cochez si nécessaire)
+   
+   6. Cliquez sur OK
+
+   ✅ C'EST TOUT !
+
+
+ÉTAPE 3 : Vérifier que c'est bien ajouté
+───────────────────────────────────────────────────────────────
+   
+   Dans l'explorateur de projet, cherchez "External Libraries"
+   → Vous devriez voir : mysql-connector-j-8.0.33.jar
+
+
+ÉTAPE 4 : Relancer le serveur
+───────────────────────────────────────────────────────────────
+   
+   Relancez ChatServer.java
+   
+   Vous devriez voir :
+   ✓ Connexion à la base de données réussie !
+   ✓ Chat server starting on port 5000 ...
+
+
+═══════════════════════════════════════════════════════════════
+   SI ÇA NE FONCTIONNE PAS
+═══════════════════════════════════════════════════════════════
+
+MÉTHODE ALTERNATIVE :
+   
+   1. File → Project Structure (Ctrl+Alt+Shift+S)
+   
+   2. Libraries → + → Java
+   
+   3. Sélectionnez : C:\Users\pc\IdeaProjects\chat_room\lib\mysql-connector-j-8.0.33.jar
+   
+   4. OK → Apply → OK
+   
+   5. Build → Rebuild Project
+
+
+═══════════════════════════════════════════════════════════════
+
